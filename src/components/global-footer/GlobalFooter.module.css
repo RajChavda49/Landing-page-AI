@@ -1,0 +1,16 @@
+// src/components/global-footer/GlobalFooter.module.css
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background-color: #333;
+  color: white;
+}
+.socialMediaPrompt {
+  font-size: 16px;
+}
+.copyright {
+  margin-left: auto;
+  font-size: 14px;
+}

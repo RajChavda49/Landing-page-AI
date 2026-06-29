@@ -1,0 +1,26 @@
+// src/components/global-header/GlobalHeader.module.css
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background-color: #333;
+  color: white;
+}
+.logoContainer {
+  font-size: 24px;
+}
+.navContainer {
+  list-style-type: none;
+  display: flex;
+}
+.navList li {
+  margin-left: 1rem;
+}
+.navList a {
+  color: white;
+  text-decoration: none;
+}
+.navList a:hover {
+  text-decoration: underline;
+}
